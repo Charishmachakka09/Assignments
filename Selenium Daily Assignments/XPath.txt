@@ -1,0 +1,5 @@
+1. //*[text()='Rahul Sharma']
+2. (//*[@class='price'])[1]
+3. //h3[starts-with(text(),'Laptop')]
+4. //*[text()='Java']/parent::*/parent::*/parent::*
+5. //*[contains(text(),'terms and conditions')]
